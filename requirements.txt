@@ -1,0 +1,8 @@
+# Core script uses only the Python standard library (Python 3.9+).
+# The packages below are optional extras.
+
+# Loads credentials from a .env file automatically
+python-dotenv>=1.0.0
+
+# Only needed for AI mode (--ai)
+anthropic>=0.40.0
